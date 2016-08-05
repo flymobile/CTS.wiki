@@ -1,7 +1,8 @@
-###android.hardware.cts.CameraGLTest#testCameraToSurfaceTextureMetadata
+> android.hardware.cts.CameraGLTest#testCameraToSurfaceTextureMetadata
 
+Fail信息
 ***
->           <TestCase name="CameraGLTest" priority="">
+>         <TestCase name="CameraGLTest" priority="">
 >             <Test name="testCameraToSurfaceTextureMetadata" result="fail" starttime="Fri Aug 05 10:08:39 CST 2016" endtime="Fri Aug 05 10:18:02 CST 2016">
 >               <FailedScene message="junit.framework.AssertionFailedError: Too many frame intervals out of frame rate bounds: 98, limit 4&#13;&#10;at junit.framework.Assert.fail(Assert.java:50)&#13;">
 >                 <StackTrace>junit.framework.AssertionFailedError: Too many frame intervals out of frame rate bounds: 98, limit 4
