@@ -7,3 +7,10 @@
 
 ### 信息发送接收相关
 ####   [android.telephony.cts.MmsTest#testSendMmsMessage](https://github.com/flymobile/CTSTools/wiki/android.telephony&NoReceiveSmsPermissionTest)
+####   [android.telephony.cts.SimRestrictedApisTest#testInjectSmsPdu](https://github.com/flymobile/CTSTools/wiki/android.telephony&NoReceiveSmsPermissionTest)
+####   [android.telephony.cts.SmsManagerTest#testSendAndReceiveMessages](https://github.com/flymobile/CTSTools/wiki/android.telephony&NoReceiveSmsPermissionTest)
+####   [android.telephony.gsm.cts.SmsManagerTest#testSendAndReceiveMessages](https://github.com/flymobile/CTSTools/wiki/android.telephony&NoReceiveSmsPermissionTest)
+####   [android.permission.cts.NoSystemFunctionPermissionTest#testSendSms](https://github.com/flymobile/CTSTools/wiki/android.telephony&NoReceiveSmsPermissionTest)
+####   [android.permission2.cts.NoReceiveSmsPermissionTest#testReceiveTextMessage](https://github.com/flymobile/CTSTools/wiki/android.telephony&NoReceiveSmsPermissionTest)
+
+    
