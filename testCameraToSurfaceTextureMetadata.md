@@ -1,6 +1,6 @@
 > android.hardware.cts.CameraGLTest#testCameraToSurfaceTextureMetadata
 
-Fail信息
+*Fail信息
 ***
 >         <TestCase name="CameraGLTest" priority="">
 >             <Test name="testCameraToSurfaceTextureMetadata" result="fail" starttime="Fri Aug 05 10:08:39 CST 2016" endtime="Fri Aug 05 10:18:02 CST 2016">
@@ -25,3 +25,6 @@ Fail信息
 > at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:679)
 > </StackTrace>
 >               </FailedScene>
+
+
+* 此条是由于光线较弱引起，在较亮的环境或对其补光 即可通过
