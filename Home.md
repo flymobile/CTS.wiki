@@ -1,4 +1,7 @@
-# CTS 测试项fail分析
+# Android 6.0 CTS 测试项fail分析
+### Camera 相关
+####  [android.hardware.cts.CameraGLTest#testCameraToSurfaceTextureMetadata  ](https://github.com/flymobile/CTSTools/wiki/testCameraToSurfaceTextureMetadata)
+
 ###NetworkUsageStatsTest 相关
 ####  [android.app.usage.cts.NetworkUsageStatsTest#testAppDetails  ](https://github.com/flymobile/CTSTools/wiki/NetworkUsageStatsTest)
 ####  [android.app.usage.cts.NetworkUsageStatsTest#testAppSummary   ](https://github.com/flymobile/CTSTools/wiki/NetworkUsageStatsTest)
