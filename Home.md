@@ -19,4 +19,6 @@
 ####   [android.permission.cts.NoSystemFunctionPermissionTest#testSendSms](https://github.com/flymobile/CTSTools/wiki/android.telephony&NoReceiveSmsPermissionTest)
 ####   [android.permission2.cts.NoReceiveSmsPermissionTest#testReceiveTextMessage](https://github.com/flymobile/CTSTools/wiki/android.telephony&NoReceiveSmsPermissionTest)
 
-    
+# GTS 测试项fail分析
+
+# CTSVerifier 测试项fail分析
