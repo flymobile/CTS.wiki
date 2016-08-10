@@ -19,3 +19,6 @@
 
 ##相机相关
 #### [android.app.cts.SystemFeaturesTest#testCameraFeatures](https://github.com/flymobile/CTSTools/wiki/android.app.cts.SystemFeaturesTest%23testCameraFeatures)
+
+#### [android.hardware.camera2.cts.RecordingTest#testBurstVideoSnapshot ](https://github.com/flymobile/CTSTools/wiki/android.hardware.camera2.cts.RecordingTest)
+#### [android.hardware.camera2.cts.RecordingTest#testVideoSnapshot](https://github.com/flymobile/CTSTools/wiki/android.hardware.camera2.cts.RecordingTest)
