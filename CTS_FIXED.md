@@ -16,3 +16,6 @@
 
 ##系统相关
 #### [android.app.cts.SystemFeaturesTest#testLiveWallpaperFeature](https://github.com/flymobile/CTSTools/wiki/android.app.cts.SystemFeaturesTest)
+
+##相机相关
+#### [android.app.cts.SystemFeaturesTest#testCameraFeatures](https://github.com/flymobile/CTSTools/wiki/android.app.cts.SystemFeaturesTest%23testCameraFeatures)
