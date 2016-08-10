@@ -40,3 +40,38 @@
         1.    baseline/kernel-3.18/drivers/misc/xxxxx/imgsensor/src/XXXX/camera_project/XXX
         2.    baseline/vendor/xxxxx/proprietary/custom/XXXX/hal/sendepfeature（后置摄像头）
         3.    baseline/vendor/xxxxx/proprietary/custom/XXXX/hal/sendepfeature（前置摄像头各种size的更改尤其是fps的修改）
+
+
+## Case02
+
+> android.hardware.camera2.cts.RecordingTest#testBasicRecording    
+> android.hardware.camera2.cts.RecordingTest#ttestRecordingFromPersistentSurface    
+
+
+###  Fail信息
+
+> -- testBasicRecording    fail    junit.framework.AssertionFailedError: Frame rate range [20, 20] (for profile ID 2) must be one of the camera device available FPS range! at junit.framework.Assert.fail(Assert.java:50)
+> -- testRecordingFromPersistentSurface    fail    junit.framework.AssertionFailedError: Frame rate range [20, 20] (for profile ID 2) must be one of the camera device available FPS range! at junit.framework.Assert.fail(Assert.java:50)
+
+### 解决方案
+   1.     查看设备信息
+   Camera：CAM[1]：xxxxxmipiraw   （后置摄像头）main camera  
+            CAM[2]：xxxxxxxxxxxxxxx（前置摄像头）sub camera
+   2.    路径：vendor/mediatek/proprietary/custom/xxxx/hal/sendepfeature/下修改对应的配置
+   //  Preview Frame Rate Range
+       FTABLE_CONFIG_AS_TYPE_OF_USER(
+           KEY_AS_(CameraParameters::KEY_PREVIEW_FPS_RANGE),
+           SCENE_AS_DEFAULT_SCENE(
+               ITEM_AS_DEFAULT_("30000,30000"),
+               ITEM_AS_USER_LIST_(
+               "(10000,30000)",
+                   "(15000,15000)",
+               +   "(20000,20000)",
+                   "(24000,24000)",
+                   "(30000,30000)",
+                   "(60000,60000)",
+                   "(120000,120000)",
+               )
+           ),
+       )
+      
