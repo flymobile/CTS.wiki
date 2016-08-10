@@ -27,8 +27,15 @@
 ##浏览器相关
 #### [com.android.cts.browser.BrowserBenchTest#testOctane](https://github.com/flymobile/CTSTools/wiki/com.android.cts.browser.BrowserBenchTest)
 
+##Security(安全）、权限相关
+####[android.cts.security.SELinuxNeverallowRulesTest#testNeverallowRules107](https://github.com/flymobile/CTSTools/wiki/SELinuxNeverallowRulesTest)
+####[android.cts.security.SELinuxNeverallowRulesTest#testNeverallowRules164](https://github.com/flymobile/CTSTools/wiki/SELinuxNeverallowRulesTest)
+
+
 ##其它
 #### [com.android.cts.devicepolicy.CustomDeviceOwnerTest#testOwnerChangedBroadcast](https://github.com/flymobile/CTSTools/wiki/com.android.cts.devicepolicy)
 #### [com.android.cts.devicepolicy.LauncherAppsSingleUserTest#testLauncherCallbackPackageAddedMainUser](https://github.com/flymobile/CTSTools/wiki/com.android.cts.devicepolicy)
 #### [com.android.cts.devicepolicy.LauncherAppsSingleUserTest#testLauncherCallbackPackageChangedMainUser ](https://github.com/flymobile/CTSTools/wiki/com.android.cts.devicepolicy)
 #### [com.android.cts.devicepolicy.LauncherAppsSingleUserTest#ttestLauncherCallbackPackageRemovedMainUser](https://github.com/flymobile/CTSTools/wiki/com.android.cts.devicepolicy)
+####[android.app.cts.SystemFeaturesTest#testLiveWallpaperFeature](https://github.com/flymobile/CTSTools/wiki/testLiveWallpaperFeature)
+
