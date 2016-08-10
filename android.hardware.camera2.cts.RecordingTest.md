@@ -33,14 +33,23 @@
 尽可能在符合camera sensor spec的基础上减少延时；
 
       camera sensor driver I2C speed提高：
+
 默认的I2C speed应该是100K, 如果camera sensor可支持，可以尝试提高到400K来测试，这样camera driver中读写I2C的速度会提高到之前的4倍；
+
      camera driver在不影响画面显示的情况下尽可能减少delay frame:
+
          如下的数值尽可能减少：
-         .cap_delay_frame = 3,
-         .pre_delay_frame = 3,
-         .video_delay_frame = 3,  
+
+*          .cap_delay_frame = 3,
+*          .pre_delay_frame = 3,
+*          .video_delay_frame = 3,  
+
 实际中，可以先都改为0来测试cts是否可以pass, 如果可以pass, 再查看camera preview/capture/video开始显示画面时是否有黑屏/绿屏/杂线的问题，如果有，可以酌情。
+
 修改路径：
+
 baseline/kernel-3.10/drivers/misc/xxxxx/mach/xxxx/xxxx/
+
 baseline/vendor/xxxxx/proprietary/platform/xxxxx/hardware/xxxxxcam/core/featureio/pipe/aaa/aaa_hal.cpp
+
 baseline/vendor/xxx/xxx/ccccccc/hal/sendepfeature/
