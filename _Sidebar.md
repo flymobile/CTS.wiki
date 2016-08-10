@@ -1,1 +1,1 @@
-[KAZAM](www.kazam.mobi)
+[Android6.0 CTS 修改方法汇总](https://github.com/flymobile/CTSTools/wiki/CTS_FIXED)
