@@ -7,7 +7,7 @@
 
 异常如下：
 ***
-![Screenshot](https://github.com/flymobile/CTSTools/blob/master/picture/EncodeVirtualDisplayWithCompositionTest.png.png)
+![Screenshot](https://github.com/flymobile/CTSTools/blob/master/picture/EncodeVirtualDisplayWithCompositionTest.png)
 
 解决方法如下：
 ***
