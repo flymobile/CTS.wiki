@@ -9,9 +9,6 @@
 ### 解决方案
 
 修改：devices/x x x/vvvv/media_codecs_xxxxx_video.xml
-
        <MediaCodec name="OMX.MTK.VIDEO.DECODER.HEVC" type="video/hevc" >
-
 -            <Limit name="size" min="16x16" max="1920x1088" />
-
 +            <Limit name="size" min="16x16" max="1280x720" />
