@@ -1,4 +1,4 @@
-# Android 6.0 CTS 测试项fail分析(非系统问题可PASS)
+# Android 6.0 CTS fail项分析(非问题可PASS)
 ### Camera 相关
 ####  [android.hardware.cts.CameraGLTest#testCameraToSurfaceTextureMetadata  ](https://github.com/flymobile/CTSTools/wiki/testCameraToSurfaceTextureMetadata)
 
