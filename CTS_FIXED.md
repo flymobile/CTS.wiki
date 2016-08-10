@@ -9,3 +9,10 @@
 ####  [android.media.cts.EncodeVitualDisplayWithCompositionTest#testRendering800X480RemotelyWith3Windows ](https://github.com/flymobile/CTSTools/wiki/android.media.cts.EncodeVitualDisplayWithCompositionTest)
 ####  [android.media.cts.EncodeVitualDisplayWithCompositionTest#testRenderMaxResolutionLocally ](https://github.com/flymobile/CTSTools/wiki/android.media.cts.EncodeVitualDisplayWithCompositionTest)
 ####  [android.media.cts.EncodeVitualDisplayWithCompositionTest#testRenderMaxResolutionRemotely](https://github.com/flymobile/CTSTools/wiki/android.media.cts.EncodeVitualDisplayWithCompositionTest)
+
+####  [android.media.cts.VisualizerTes#test4_1MeasurePeakRms ](https://github.com/flymobile/CTSTools/wiki/android.media.cts.VisualizerTes)
+####  [android.media.cts.VisualizerTes#test4_2MeasurePeakRmsLongMP3](https://github.com/flymobile/CTSTools/wiki/android.media.cts.VisualizerTes)
+
+
+##系统相关
+#### [android.app.cts.SystemFeaturesTest#testLiveWallpaperFeature](https://github.com/flymobile/CTSTools/wiki/android.app.cts.SystemFeaturesTest)
