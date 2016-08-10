@@ -1,3 +1,5 @@
+##CASE01
+
 > android.cts.security.SELinuxNeverallowRulesTest#testNeverallowRules107        
 
 ### Fail信息
@@ -13,7 +15,7 @@
 
 git revert 。。。。。
 
-
+##CASE02
 > android.cts.security.SELinuxNeverallowRulesTest#testNeverallowRules164
 
 ### Fail信息
