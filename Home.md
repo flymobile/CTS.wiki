@@ -31,3 +31,8 @@
 
 # CTSVerifier 测试项fail分析
 *[展讯平台CTSVerifier测试项指导](https://github.com/flymobile/CTSTools/blob/master/SPRD-Android_6.0_CTS_Verifier.pdf)
+
+
+
+#安卓6.0部分CTS FAIL 解决方案
+[Android 6.0部分CTS FAIL 解决方案](https://github.com/flymobile/CTSTools/wiki/CTS_FIXED)
