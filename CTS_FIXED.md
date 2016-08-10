@@ -22,3 +22,8 @@
 
 #### [android.hardware.camera2.cts.RecordingTest#testBurstVideoSnapshot ](https://github.com/flymobile/CTSTools/wiki/android.hardware.camera2.cts.RecordingTest)
 #### [android.hardware.camera2.cts.RecordingTest#testVideoSnapshot](https://github.com/flymobile/CTSTools/wiki/android.hardware.camera2.cts.RecordingTest)
+
+
+##浏览器相关
+#### [com.android.cts.browser.BrowserBenchTest#testOctane](https://github.com/flymobile/CTSTools/wiki/com.android.cts.browser.BrowserBenchTest)
+
