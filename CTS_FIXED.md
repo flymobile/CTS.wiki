@@ -27,3 +27,8 @@
 ##浏览器相关
 #### [com.android.cts.browser.BrowserBenchTest#testOctane](https://github.com/flymobile/CTSTools/wiki/com.android.cts.browser.BrowserBenchTest)
 
+##其它
+#### [com.android.cts.devicepolicy.CustomDeviceOwnerTest#testOwnerChangedBroadcast](https://github.com/flymobile/CTSTools/wiki/com.android.cts.devicepolicy)
+#### [com.android.cts.devicepolicy.LauncherAppsSingleUserTest#testLauncherCallbackPackageAddedMainUser](https://github.com/flymobile/CTSTools/wiki/com.android.cts.devicepolicy)
+#### [com.android.cts.devicepolicy.LauncherAppsSingleUserTest#testLauncherCallbackPackageChangedMainUser ](https://github.com/flymobile/CTSTools/wiki/com.android.cts.devicepolicy)
+#### [com.android.cts.devicepolicy.LauncherAppsSingleUserTest#ttestLauncherCallbackPackageRemovedMainUser](https://github.com/flymobile/CTSTools/wiki/com.android.cts.devicepolicy)
