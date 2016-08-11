@@ -33,7 +33,8 @@
 ##Security(安全）、权限相关
 ####[android.cts.security.SELinuxNeverallowRulesTest#testNeverallowRules107](https://github.com/flymobile/CTSTools/wiki/SELinuxNeverallowRulesTest)
 ####[android.cts.security.SELinuxNeverallowRulesTest#testNeverallowRules164](https://github.com/flymobile/CTSTools/wiki/SELinuxNeverallowRulesTest)
-
+####[android.cts.security.SELinuxHostTest#testAospFailContexts ](https://github.com/flymobile/CTSTools/wiki/security_SELinuxHostTest)
+####[android.cts.security.SELinuxHostTest#testAospServiceContexts](https://github.com/flymobile/CTSTools/wiki/security_SELinuxHostTest)
 
 
 ##其它
