@@ -2,6 +2,7 @@
 > android.telephony.cts.TelephonyManagerTest#testGetDeviceIdForSlotId
 
 异常信息如下：
+
          <TestSuite name="android">
            <TestSuite name="telephony">
              <TestSuite name="cts">
@@ -68,3 +69,4 @@
              </TestSuite>
            </TestSuite>
          </TestSuite>
+
