@@ -1,7 +1,7 @@
 > android.telephony.cts.TelephonyManagerTest#testGetDeviceId
 > android.telephony.cts.TelephonyManagerTest#testGetDeviceIdForSlotId
 
-异常信息如下：
+###异常信息如下：
 
          <TestSuite name="android">
            <TestSuite name="telephony">
@@ -70,3 +70,7 @@
            </TestSuite>
          </TestSuite>
 
+
+###解决方法：
+
+IMEI校验无效，需重新写IMEI号，使用SN工具（具体软件工具请与ODM联系）
