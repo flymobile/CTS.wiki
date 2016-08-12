@@ -9,6 +9,7 @@
 ####  [ android.app.usage.cts.NetworkUsageStatsTest#testUidDetails  ](https://github.com/flymobile/CTSTools/wiki/NetworkUsageStatsTest)
 ####  [android.app.usage.cts.NetworkUsageStatsTest#testUserSummary  ](https://github.com/flymobile/CTSTools/wiki/NetworkUsageStatsTest)
 
+
 ### 信息发送接收相关
 ####   [android.telephony.cts.MmsTest#testSendMmsMessage](https://github.com/flymobile/CTSTools/wiki/android.telephony&NoReceiveSmsPermissionTest)
 ####   [android.telephony.cts.SimRestrictedApisTest#testInjectSmsPdu](https://github.com/flymobile/CTSTools/wiki/android.telephony&NoReceiveSmsPermissionTest)
@@ -25,6 +26,9 @@
 ###网络NDS
 ####   [android.net.cts.DnsTest#testDnsWorks](https://github.com/flymobile/CTSTools/wiki/testDnsWorks)
 
+###TelephonyManagerTest相关
+####   [android.telephony.cts.TelephonyManagerTest#testGetDeviceId](https://github.com/flymobile/CTSTools/wiki/android.telephony.cts.TelephonyManagerTest)
+####   [android.telephony.cts.TelephonyManagerTest#testGetDeviceIdForSlotId](https://github.com/flymobile/CTSTools/wiki/android.telephony.cts.TelephonyManagerTest)
 
 # GTS 测试项fail分析
 ####   [com.google.android.xts.permissions.DefaultPermissionGrantPolicyTest#testDefaultGrants](https://github.com/flymobile/CTSTools/wiki/testDefaultGrants)
