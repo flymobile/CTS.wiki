@@ -5,7 +5,7 @@
 
 ***
 
-1. ### 若存在com.fly.sts 包
+###1.  若存在com.fly.sts 包
 
 **Fail信息**
 
@@ -15,7 +15,7 @@
 
 请查看 [附件email](https://github.com/flymobile/CTSTools/blob/master/file/waivefile/mtk/ATT_0015DD.eml)----此条waive
 
-2. ### 若为MTK平台
+###2.若为MTK平台
 
 **Fail信息**
 
