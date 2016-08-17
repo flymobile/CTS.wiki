@@ -22,3 +22,8 @@
 ![Screenshot](https://github.com/flymobile/CTSTools/blob/master/picture/testDefaultGrants_googlequicksearchbox.png)
 
 请查看附件[waive PPT 文档](https://github.com/flymobile/CTSTools/blob/master/file/waivefile/mtk/GTS Waive Report_ALPS02348608 _testDefaultGrants.pdf)----此条waive
+
+
+
+###3.若为SPRD平台
+请查看附件[waive PPT 文档](https://github.com/flymobile/CTSTools/blob/master/file/waivefile/sprd/TR_for_testDefaultGrants!.ppt)----此条waive
