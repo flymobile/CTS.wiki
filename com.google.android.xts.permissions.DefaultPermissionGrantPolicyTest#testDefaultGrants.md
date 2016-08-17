@@ -26,4 +26,10 @@
 
 
 ###3.若为SPRD平台
+
+**Fail信息**
+
+![Screenshot](https://github.com/flymobile/CTSTools/blob/master/picture/testDefaultGrants_googlequicksearchbox.png)
+
+
 请查看附件[waive PPT 文档](https://github.com/flymobile/CTSTools/blob/master/file/waivefile/sprd/TR_for_testDefaultGrants!.ppt)----此条waive
