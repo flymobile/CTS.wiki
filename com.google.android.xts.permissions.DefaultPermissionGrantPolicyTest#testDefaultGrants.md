@@ -9,7 +9,7 @@
 
 **Fail信息**
 
-![Screenshot](![Screenshot](https://github.com/flymobile/CTSTools/blob/master/picture/testDefaultGrants_com_fly_sts.png))
+(![Screenshot](https://github.com/flymobile/CTSTools/blob/master/picture/testDefaultGrants_com_fly_sts.png)
 
 **waive说明**
 
