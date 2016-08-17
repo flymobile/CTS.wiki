@@ -9,9 +9,16 @@
 
 **Fail信息**
 
-(![Screenshot](https://github.com/flymobile/CTSTools/blob/master/picture/testDefaultGrants_com_fly_sts.png)
+![Screenshot](https://github.com/flymobile/CTSTools/blob/master/picture/testDefaultGrants_com_fly_sts.png)
 
 **waive说明**
 
-请查看 [附件](https://github.com/flymobile/CTSTools/blob/master/file/waivefile/mtk/ATT_0015DD.eml)
+请查看 [附件email](https://github.com/flymobile/CTSTools/blob/master/file/waivefile/mtk/ATT_0015DD.eml)----此条waive
 
+2. ### 若为MTK平台
+
+**Fail信息**
+
+![Screenshot](https://github.com/flymobile/CTSTools/blob/master/picture/testDefaultGrants_googlequicksearchbox.png)
+
+请查看附件[waive PPT 文档](https://github.com/flymobile/CTSTools/blob/master/file/waivefile/mtk/GTS Waive Report_ALPS02348608 _testDefaultGrants.pdf)----此条waive
