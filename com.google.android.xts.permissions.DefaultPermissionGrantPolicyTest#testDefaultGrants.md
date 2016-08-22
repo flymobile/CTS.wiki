@@ -33,3 +33,7 @@
 
 
 请查看附件[waive PPT 文档](https://github.com/flymobile/CTSTools/blob/master/file/waivefile/sprd/TR_for_testDefaultGrants!.ppt)----此条waive
+
+
+### 1G内存解决方法
+![Screenshot](https://github.com/flymobile/CTSTools/blob/master/picture/com.google.android.xts.permissions.DefaultPermissionGrantPolicyTest%23testDefaultGrants.png)
