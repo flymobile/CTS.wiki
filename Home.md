@@ -25,10 +25,15 @@
 
 ###网络NDS
 ####   [android.net.cts.DnsTest#testDnsWorks](https://github.com/flymobile/CTSTools/wiki/testDnsWorks)
+####   [android.net.cts.MultinetworkApiTest#testNativeDatagramTransmission](https://github.com/flymobile/CTSTools/wiki/android.net.cts.MultinetworkApiTest%23testNativeDatagramTransmission)
+
 
 ###TelephonyManagerTest相关
 ####   [android.telephony.cts.TelephonyManagerTest#testGetDeviceId](https://github.com/flymobile/CTSTools/wiki/android.telephony.cts.TelephonyManagerTest)
 ####   [android.telephony.cts.TelephonyManagerTest#testGetDeviceIdForSlotId](https://github.com/flymobile/CTSTools/wiki/android.telephony.cts.TelephonyManagerTest)
+
+### SDCard相关
+####[com.android.cts.appsecurity.AdoptableHostTest#testPrimaryStorage](https://github.com/flymobile/CTSTools/wiki/com.android.cts.appsecurity.AdoptableHostTest%23testPrimaryStorage)
 
 # GTS 测试项fail分析
 ####   [com.google.android.xts.permissions.DefaultPermissionGrantPolicyTest#testDefaultGrants](https://github.com/flymobile/CTSTools/wiki/testDefaultGrants)
