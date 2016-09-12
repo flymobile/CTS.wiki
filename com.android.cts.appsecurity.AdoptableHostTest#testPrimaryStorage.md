@@ -8,4 +8,4 @@
 
 ### 解决说明：
 
-![https://github.com/flymobile/CTSTools/blob/master/picture/testPrimaryStorage.png)
+![Screenshot](https://github.com/flymobile/CTSTools/blob/master/picture/testPrimaryStorage.png)
