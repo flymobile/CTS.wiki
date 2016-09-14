@@ -20,6 +20,8 @@
 
 ####[com.google.android.xts.media.MediaCodecStressTest#testDecodeDecodeCompositeEncode1080p](https://github.com/flymobile/CTSTools/wiki/com.google.android.xts.media.MediaCodecStressTest%23testDecodeDecodeCompositeEncode1080p)
 
+####[com.google.android.xts.location.LocationHostTest#testSetting](https://github.com/flymobile/CTSTools/wiki/com.google.android.xts.location.LocationHostTest%23testSetting)
+
 
 #CTSVerifier
 
