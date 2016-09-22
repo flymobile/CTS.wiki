@@ -13,6 +13,7 @@ _This test (com.google.android.xts.location.LocationHostTest-- testSetting) pass
 
 
 ####解决方案：
-_#####在Android 6.0 平台
-一、更新GMS8 即可PASS
-二、在GMS R7 版本软件，登录Google帐号可PASS_
+#####在Android 6.0 平台
+_一、更新GMS8 即可PASS_
+
+_二、在GMS R7 版本软件，登录Google帐号可PASS_
