@@ -11,3 +11,8 @@
 ####注释：
 _This test (com.google.android.xts.location.LocationHostTest-- testSetting) passes  if you install the latest GMS core. It is available in the GMS unbundled folder ( [https://drive.google.com/corp/drive/u/0/folders/0B972IWc79gjcZkdocVNZSmxVT1E](https://drive.google.com/corp/drive/u/0/folders/0B972IWc79gjcZkdocVNZSmxVT1E) ). Please use this in future. But I will waive for this build,as it should update automatically._
 
+
+####解决方案：
+_#####在Android 6.0 平台
+一、更新GMS8 即可PASS
+二、在GMS R7 版本软件，登录Google帐号可PASS_
