@@ -1,7 +1,10 @@
 ## tests.targets.security.cert.CertificateTest
 
-###-- testVerifyMD2_chain
-###-- testVerifyMD2_chain
+> ###-- testVerifyMD2_chain
+> ###-- testVerifyMD2_chain
+
+**GMS version:R8,R9,R10**
+**cts version:R9,R12**
 
 ##Fail 信息
 ![Fail](https://github.com/flymobile/CTS/blob/master/picture/tests.targets.security.cert.CertificateTest.png)
