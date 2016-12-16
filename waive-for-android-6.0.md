@@ -5,8 +5,7 @@
 
 ##android.keystore.cts.KeyChainTest
 
-#####[android.keystore.cts.KeyChainTest#testIsBoundKeyAlgorithm_RequiredAlgorithmsSupported]
-(https://github.com/flymobile/CTSTools/wiki/CTS-testIsBoundKeyAlgorithm_RequiredAlgorithmsSupported)
+##### [android.keystore.cts.KeyChainTest#testIsBoundKeyAlgorithm_RequiredAlgorithmsSupported](https://github.com/flymobile/CTSTools/wiki/CTS-testIsBoundKeyAlgorithm_RequiredAlgorithmsSupported)
 
 ##android.media.cts.EncodeVirtualDisplayWithCompositionTest
 
