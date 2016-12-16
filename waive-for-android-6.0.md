@@ -21,6 +21,12 @@
 
 > ####[--testEncryption](https://github.com/flymobile/CTS/wiki/android.security.cts.EncryptionTest%23testEncryption)
 
+
+###tests.targets.security.cert.CertificateTest
+
+> ####[-- testVerifyMD2_chain](https://github.com/flymobile/CTS/wiki/tests.targets.security.cert.CertificateTest)
+> ####[-- testVerifyMD2_chain](https://github.com/flymobile/CTS/wiki/tests.targets.security.cert.CertificateTest)
+
 # GTS 
 
 ###com.google.android.xts.permissions.DefaultPermissionGrantPolicyTest
