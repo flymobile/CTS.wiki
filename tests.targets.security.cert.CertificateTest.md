@@ -4,6 +4,7 @@
 > ###-- testVerifyMD2_chain
 
 **GMS version:R8,R9,R10**
+
 **cts version:R9,R12**
 
 ##Fail 信息
