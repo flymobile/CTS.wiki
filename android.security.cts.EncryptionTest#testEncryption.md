@@ -1,8 +1,10 @@
 > android.security.cts.EncryptionTest#testEncryption
 
-### 平台：QC8916
-### GMS版本：R8
-### CTS版本：R9
+** 平台：QC8916**
+
+ **GMS版本：R8**
+
+ **CTS版本：R9**
 
 ## waive说明
 
