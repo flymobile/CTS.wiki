@@ -30,6 +30,12 @@
 > ####[-- testVerifyMD2_chain](https://github.com/flymobile/CTS/wiki/tests.targets.security.cert.CertificateTest)
 > ####[-- testVerifyMD2_chain](https://github.com/flymobile/CTS/wiki/tests.targets.security.cert.CertificateTest)
 
+
+###android.security.cts.UsbDebuggingAuthWithoutUnlockTest
+
+>####[-- testDebugAuthWithoutUnlock](https://github.com/flymobile/CTS/wiki/android.security.cts.UsbDebuggingAuthWithoutUnlockTest)
+
+
 # GTS 
 
 ###com.google.android.xts.permissions.DefaultPermissionGrantPolicyTest
