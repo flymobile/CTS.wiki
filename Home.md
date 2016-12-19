@@ -64,7 +64,7 @@
 ### SDCard相关
 ####com.android.cts.appsecurity.AdoptableHostTest
 
-> #####[com.android.cts.appsecurity.AdoptableHostTest#testPrimaryStorage](https://github.com/flymobile/CTSTools/wiki/com.android.cts.appsecurity.AdoptableHostTest%23testPrimaryStorage)
+> #####[--testPrimaryStorage](https://github.com/flymobile/CTSTools/wiki/com.android.cts.appsecurity.AdoptableHostTest%23testPrimaryStorage)
 
 
 # GTS 测试项fail分析
