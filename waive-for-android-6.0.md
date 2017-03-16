@@ -8,7 +8,7 @@
 
 > ##### [--testIsBoundKeyAlgorithm_RequiredAlgorithmsSupported](https://github.com/flymobile/CTSTools/wiki/CTS-testIsBoundKeyAlgorithm_RequiredAlgorithmsSupported)
 
-###android.media.cts.EncodeVirtualDisplayWithCompositionTest
+### android.media.cts.EncodeVirtualDisplayWithCompositionTest
 
 > #### [--testRendering800x480Locally](https://github.com/flymobile/CTSTools/wiki/android.media.cts.EncodeVirtualDisplayWithCompositionTest)
 > #### [--testRendering800x480LocallyWith3Windows](https://github.com/flymobile/CTSTools/wiki/android.media.cts.EncodeVirtualDisplayWithCompositionTest)
