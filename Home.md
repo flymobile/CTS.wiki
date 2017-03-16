@@ -26,7 +26,7 @@
 
 > #####   [--testInjectSmsPdu](https://github.com/flymobile/CTSTools/wiki/android.telephony&NoReceiveSmsPermissionTest)
 
-####android.telephony.cts.SmsManagerTest
+#### android.telephony.cts.SmsManagerTest
 
 > #####   [--testSendAndReceiveMessages](https://github.com/flymobile/CTSTools/wiki/android.telephony&NoReceiveSmsPermissionTest)
 > #####   [--testSendAndReceiveMessages](https://github.com/flymobile/CTSTools/wiki/android.telephony&NoReceiveSmsPermissionTest)
@@ -39,7 +39,7 @@
 
 > #####   [--testReceiveTextMessage](https://github.com/flymobile/CTSTools/wiki/android.telephony&NoReceiveSmsPermissionTest)
 
-###蓝牙相关
+### 蓝牙相关
 
 #### android.bluetooth.cts.BluetoothLeScanTest
 
@@ -76,5 +76,5 @@
 
 
 
-#安卓6.0部分CTS FAIL 解决方案
+# 安卓6.0部分CTS FAIL 解决方案
 [Android 6.0部分CTS FAIL 解决方案](https://github.com/flymobile/CTSTools/wiki/CTS_FIXED)
