@@ -72,7 +72,7 @@
 > #####   [--testDefaultGrants](https://github.com/flymobile/CTSTools/wiki/testDefaultGrants)
 
 # CTSVerifier 测试项fail分析
-* [展讯平台CTSVerifier测试项指导](https://github.com/flymobile/CTSTools/blob/master/SPRD-Android_6.0_CTS_Verifier.pdf)
+* [展讯平台CTSVerifier测试项指导](https://github.com/flymobile/CTS/blob/master/file/SPRD-Android_6.0_CTS_Verifier.pdf)
 
 
 
