@@ -91,10 +91,10 @@ Options:
 
 注： andoird 6.0 以下为
  
-1. 对所有Fail添加为一个plan 
+> 1. 对所有Fail添加为一个plan 
 
-命令： add derivedplan --plan  PLANNAME -s <session_id> -r [fail/pass/...]
+> 命令： add derivedplan --plan  PLANNAME -s <session_id> -r [fail/pass/...]
 
-2.再执行生成的PLAN
+> 2.再执行生成的PLAN
 
-命令：run cts --plan PLANNAME -s DEVICE_ID 
+> 命令：run cts --plan PLANNAME -s DEVICE_ID 
