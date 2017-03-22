@@ -75,3 +75,12 @@ Options:
 > run cts --plan CTS -s DEVICE_ID 
 
 
+### *  测试某一条用例
+
+例：![screen](https://github.com/flymobile/CTS/blob/master/picture/EncodeVirtualDisplayWithCompositionTest.png)
+
+> run cts -m android.media -t android.media.cts.EncodeVirtualDisplayWithCompositionTest#testRendering800x480Locally
+
+注： andoird 6.0 以下为
+
+> run cts -c android.media.cts.EncodeVirtualDisplayWithCompositionTest#testRendering800x480Locally
